@@ -1,0 +1,66 @@
+{
+  "id": "Q6",
+  "run_id": "5cb80270bc9b",
+  "input": "Як налаштувати кешування запитів GraphQL?",
+  "output": "Знання про налаштування кешування запитів GraphQL у базі відсутні. Можливо, інформація знаходиться під іншим заголовком або в окремому документі.",
+  "result": {
+    "state": {},
+    "trace": [
+      {
+        "t": 19.06,
+        "author": "kb_assistant",
+        "node": "kb_assistant",
+        "route": null,
+        "text": "",
+        "tools": [
+          "search_knowledge(налаштування кешування запитів GraphQL)"
+        ]
+      },
+      {
+        "t": 19.19,
+        "author": "kb_assistant",
+        "node": "kb_assistant",
+        "route": null,
+        "text": "",
+        "tools": []
+      },
+      {
+        "t": 27.8,
+        "author": "kb_assistant",
+        "node": "kb_assistant",
+        "route": null,
+        "text": "",
+        "tools": [
+          "search_knowledge(GraphQL кешування)"
+        ]
+      },
+      {
+        "t": 27.93,
+        "author": "kb_assistant",
+        "node": "kb_assistant",
+        "route": null,
+        "text": "",
+        "tools": []
+      },
+      {
+        "t": 39.54,
+        "author": "kb_assistant",
+        "node": "kb_assistant",
+        "route": null,
+        "text": "Знання про налаштування кешування запитів GraphQL у базі відсутні. Можливо, інформація знаходиться під іншим заголовком або в окремому документі.",
+        "tools": []
+      }
+    ],
+    "final_text": "Знання про налаштування кешування запитів GraphQL у базі відсутні. Можливо, інформація знаходиться під іншим заголовком або в окремому документі.",
+    "tool_outputs": [
+      "NOT_FOUND: no notes closer than 0.64 for query 'налаштування кешування запитів GraphQL' (best distance: 0.674).",
+      "NOT_FOUND: no notes closer than 0.64 for query 'GraphQL кешування' (best distance: 0.726)."
+    ],
+    "llm_calls": {
+      "kb_assistant": 3
+    },
+    "tokens": 2087,
+    "seconds": 39.54,
+    "call_limit": false
+  }
+}
